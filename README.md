@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hassan Kambakhsh — Jangjoo Labs ⚔️
 
-<!--
-**JangjooProgrammer/JangjooProgrammer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building practical AI agents & automation, one real build every week.
+I test each build, publish the code here, and teach it in Persian.
 
-Here are some ideas to get you started:
+- 🎬 Tutorials: [YouTube @JangjooLabs](https://www.youtube.com/@JangjooLabs)
+- 📎 Files & resources: [Telegram @JangjooLabs](https://t.me/JangjooLabs)
+- 📸 Short clips: [Instagram @jangjoolabs](https://www.instagram.com/jangjoolabs/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Builds
+- **powernetwork-bot** — Telegram onboarding & coaching system for a networking community (aiogram 3)
+- **jangjoo-anonymous-chat-bot** — Anonymous chat bot with wallet, coin shop and admin panel (aiogram 3)
+- **jangjoo-book-shop-bot** — Telegram book store with cart, wallet payments and admin panel (aiogram 3)
+
+New builds land here every week. Follow along on Telegram 👆
